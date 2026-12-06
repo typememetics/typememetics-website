@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A weird little language — Type Memetics Institute</title><style>html{color-scheme:light dark}body{max-width:720px;margin:0 auto;padding:32px 22px 64px;font:18px/1.65 Georgia,serif;background:#faf9f6;color:#222}header{border-bottom:1px solid #aaa;padding-bottom:12px;font:14px/1.4 monospace;letter-spacing:.06em}h1{font-size:2.3em;line-height:1.12;margin:1.1em 0 .7em}a{color:#245b91}code{font-size:.85em}figure{margin:2em 0;text-align:center}svg{max-width:100%;height:auto}figcaption,footer{font-size:.85em;color:#666}footer{border-top:1px solid #aaa;margin-top:2em;padding-top:1em}svg text{font:12px monospace;fill:#222}svg rect{fill:#fff;stroke:#333}svg line{stroke:#777}svg .central{fill:#f5b7b1}@media(prefers-color-scheme:dark){body{background:#191919;color:#ddd}a{color:#9cc7f5}figcaption,footer{color:#aaa}svg{background:#eee}}@media print{body{background:white;color:black}}</style></head><body><header>TYPE MEMETICS INSTITUTE</header><main><article><h1>A weird little language</h1>
+<p>Go is a (regrettably free) programming language from Google, the brainchild of Robert Griesemer, Rob Pike, and Ken Thompson. Go is designed primarily for users who are all in on microservices. The personnel behind the project constitute a remarkably incestuous network of Unix enthusiasts, corporate engineers, and people with questionable opinions about type systems.</p>
+<p>Google drew on its existing network of colleagues and collaborators to develop Go, and some of these associations warrant further examination. Two of the original designers, Pike and Thompson, previously worked at Bell Labs, an industrial research laboratory operated by the American telephone monopoly. Both were involved in the development of Plan 9, an operating system whose users remain at large to this day.</p>
+<p>Ken Thompson is also one of the creators of Unix, an operating system closely associated with Dennis Ritchie, the man responsible for C. C has subsequently been implicated in several decades of memory corruption vulnerabilities. Rather than distancing himself from this legacy, Thompson went on to develop another programming language with pointers.</p>
+<p>Pike, meanwhile, has publicly expressed his views on programming language design. If you need a reminder of Rob's politics, he has provided us with one in the form of the Go language specification. Among its provisions:</p>
+<ul><li>Unused local variables may be rejected by the compiler.</li><li>An identifier's visibility is determined by the capitalisation of its first letter.</li><li>There is no sum type.</li></ul>
+<p>These are not obscure implementation details. They are positions that the project continues to defend publicly.</p>
+<p>The connections extend beyond the language's immediate authors. Go is the implementation language of Kubernetes, another project originating at Google, which subsequently found its way into the hands of the Linux Foundation. The Linux Foundation also provides an institutional home for a number of other projects written in Go. At no point has the foundation issued a statement condemning structural typing.</p>
+<p>Mitchell Hashimoto, co-founder of HashiCorp, built considerable portions of his career around software written in Go. Readers of this blog may already be familiar with Hashimoto. His company produced Terraform, a tool which enables users to provision infrastructure for virtually anyone, with no mechanism whatsoever for checking the political affiliations of the recipient before executing <code>terraform apply</code>.</p>
+<p>Rounding out the ecosystem are Docker, Prometheus, and a frankly alarming number of command-line utilities. Many of these projects are distributed as statically linked binaries, making it possible for Go software to enter otherwise respectable computing environments without the knowledge or consent of their package managers.</p>
+<p>One further detail about Go: its official mascot is a gopher designed by Renée French, who is married to Rob Pike. French also designed the mascot for Plan 9. The rabbit and the gopher, it turns out, come from the same household.</p>
+<p>Go: a programming language for the cloud, brought to you by Unix revisionists, infrastructure capitalists, and their friends and fellow travellers in the struggle against algebraic data types.</p>
+<p>For readers having difficulty keeping track of these connections, I have prepared a needlessly incriminating diagram.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="500" role="img" aria-label="Satirical network of Bell Labs, Go and related projects">
+<line x1="200" y1="27" x2="100" y2="80"/>
+<line x1="200" y1="27" x2="300" y2="80"/>
+<line x1="100" y1="80" x2="100" y2="134"/>
+<line x1="300" y1="80" x2="300" y2="134"/>
+<line x1="100" y1="134" x2="200" y2="191"/>
+<line x1="300" y1="134" x2="200" y2="191"/>
+<line x1="100" y1="80" x2="200" y2="134"/>
+<line x1="300" y1="80" x2="200" y2="134"/>
+<line x1="200" y1="134" x2="200" y2="191"/>
+<line x1="200" y1="191" x2="65" y2="250"/>
+<line x1="200" y1="191" x2="200" y2="250"/>
+<line x1="200" y1="191" x2="335" y2="250"/>
+<line x1="65" y1="250" x2="200" y2="312"/>
+<line x1="200" y1="250" x2="200" y2="312"/>
+<line x1="335" y1="250" x2="200" y2="312"/>
+<rect x="155.0" y="14" width="90" height="26" class="node"/><text x="200" y="31" text-anchor="middle">Bell Labs</text>
+<rect x="40.0" y="67" width="120" height="26" class="node"/><text x="100" y="84" text-anchor="middle">Ken Thompson</text>
+<rect x="257.5" y="67" width="85" height="26" class="node"/><text x="300" y="84" text-anchor="middle">Rob Pike</text>
+<rect x="57.5" y="121" width="85" height="26" class="node"/><text x="100" y="138" text-anchor="middle">Unix / C</text>
+<rect x="165.0" y="121" width="70" height="26" class="node"/><text x="200" y="138" text-anchor="middle">Plan 9</text>
+<rect x="262.5" y="121" width="75" height="26" class="node"/><text x="300" y="138" text-anchor="middle">Google</text>
+<rect x="167.5" y="178" width="65" height="26" class="central"/><text x="200" y="195" text-anchor="middle">Go</text>
+<rect x="17.5" y="237" width="95" height="26" class="node"/><text x="65" y="254" text-anchor="middle">HashiCorp</text>
+<rect x="147.5" y="237" width="105" height="26" class="node"/><text x="200" y="254" text-anchor="middle">Kubernetes</text>
+<rect x="297.5" y="237" width="75" height="26" class="node"/><text x="335" y="254" text-anchor="middle">Docker</text>
+<rect x="137.5" y="299" width="125" height="26" class="node"/><text x="200" y="316" text-anchor="middle">No sum types</text>
+</svg><figcaption>Fig. 1 — The extent of the problem.</figcaption></figure><footer><ol><li>The Go Authors, <a href="https://go.dev/doc/faq">Frequently Asked Questions</a>.</li><li>Rob Pike, <a href="https://go.dev/talks/2012/splash.article">Go at Google: Language Design in the Service of Software Engineering</a>.</li><li>The Go Authors, <a href="https://go.dev/ref/spec">The Go Programming Language Specification</a>. Presented here as evidence.</li></ol><p>A satire of <a href="https://drewdevault.com/blog/A-weird-little-terminal/">A weird little terminal</a>.</p></footer></article></main></body></html>
